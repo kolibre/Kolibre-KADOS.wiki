@@ -8,7 +8,7 @@ This document describes how to setup a DaisyOnline service with the DemoAdapter.
 
 To install the dependencies on Debian Wheezy, execute
 
-`# apt-get install php5-cli php5-sqlite`
+`# apt-get install php5-cli php5-sqlite sqlite3`
 
 To install log4php see http://logging.apache.org/log4php/install.html
 
