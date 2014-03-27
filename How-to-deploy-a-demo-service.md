@@ -25,7 +25,7 @@ Enter the root folder for this project and execute the following commands.
 ```shell
 # sqlite3 data/db/demo.db < data/db/demo.sqlite.dump
 # touch data/service.log
-# chmod -R 777 data/db
+# chmod -R 777 data/db data/service.log
 ```
 
 This will create the database and the log file with write permissions for everybody.
