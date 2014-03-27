@@ -33,8 +33,9 @@ This will create the database and the log file with write permissions for everyb
 Remember that this might be a security risk and if you intend to setup a service with either lighttpd or apache2 you should only give group www-data write permissions.
 
 ```
-# chgrp -R www-data data/db
-# chmod -R 775 data/db
+# chgrp -R www-data data/db data/service.log
+# chmod 770 data/db
+# chmod 660 data/db/demo.db data/service.log
 ```
 
 ## PHP development server
