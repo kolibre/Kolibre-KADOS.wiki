@@ -10,7 +10,9 @@ To install the dependencies on Debian Wheezy, execute
 
 `# apt-get install php5-cli php5-sqlite sqlite3`
 
-To install log4php see http://logging.apache.org/log4php/install.html
+To install log4php see http://logging.apache.org/log4php/install.html or install with composer
+
+`# php composer.phar install`
 
 On some other platforms one might have to install an additional soap module for PHP
 
