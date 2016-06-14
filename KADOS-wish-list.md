@@ -10,14 +10,14 @@ DODP v1:
 
 DODP v2:
 * Support for DAISY Online Delivery Protocol 2.0.2 optional operations
-o	5.2.1. The getServiceAnnouncements Operation
-o	5.2.2. The markAnnouncementsAsRead Operation
-o	5.2.3. The updateBookmarks Operation
-o	5.2.4. The getBookmarks Operation
-o	5.2.5. The addContentToBookshelf Operation
-o	5.2.6. The getQuestions Operation
-o	5.2.7. The getUserCredentials Operation
-o	5.2.8. The getKeyExchangeObject Operation
-o	5.2.9. The getTermsOfService Operation
-o	5.2.10. The acceptTermsOfService Operation
-o	5.2.11. The setProgressState Operation
+    * 5.2.1. The getServiceAnnouncements Operation
+    * 5.2.2. The markAnnouncementsAsRead Operation
+    * 5.2.3. The updateBookmarks Operation
+* 5.2.4. The getBookmarks Operation
+* 5.2.5. The addContentToBookshelf Operation
+* 5.2.6. The getQuestions Operation
+* 5.2.7. The getUserCredentials Operation
+* 5.2.8. The getKeyExchangeObject Operation
+* 5.2.9. The getTermsOfService Operation
+* 5.2.10. The acceptTermsOfService Operation
+* 5.2.11. The setProgressState Operation
