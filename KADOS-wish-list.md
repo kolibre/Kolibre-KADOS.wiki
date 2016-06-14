@@ -22,3 +22,5 @@ Support for DAISY Online Delivery Protocol version 2.0.2 [optional operations](h
 * 5.2.9. The getTermsOfService Operation
 * 5.2.10. The acceptTermsOfService Operation
 * 5.2.11. The setProgressState Operation
+
+We would also like to support speech synthesis (TTS) for the production of audiotitles from texttitles. The open source TTS alternative eSpeak (espeak.sourceforge.org) and other.
