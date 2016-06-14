@@ -9,7 +9,7 @@ DODP v1:
 * Support for acqusition service model (requires implementation of getQuestions)
 
 DODP v2:
-* Support for DAISY Online Delivery Protocol 2.0.2 optional operations
+* Support for DAISY Online Delivery Protocol 2.0.2 [optional operations](http://www.daisy.org/projects/daisy-online-delivery/drafts/20100402/do-spec-20100402.html#apiReferenceOptional)
     * 5.2.1. The getServiceAnnouncements Operation
     * 5.2.2. The markAnnouncementsAsRead Operation
     * 5.2.3. The updateBookmarks Operation
