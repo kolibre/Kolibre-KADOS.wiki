@@ -1,4 +1,4 @@
-KADOS supports the basic features of the Daisy Online Delivery protocol, version 1 and 2.0.2. This is a wish list on features we'd like to implement (not in a prioritized order, but some features might depend on another feature). Suggestions are of course very welcome, throw us a mail at info@kolibre.org or to our publicly available development mailing list dev@kolibre.org.
+KADOS supports the required operations in the Daisy Online Delivery protocol, version 1 and 2.0.2. This is a wish list on features we'd like to implement (not in a prioritized order, but some features might depend on other features). Suggestions are of course very welcome, throw us a mail at info@kolibre.org or to our publicly available development mailing list dev@kolibre.org (archive available at https://groups.google.com/a/kolibre.org/forum/#!forum/dev)
 
 DODP v1:
 Support for DAISY Online Delivery Protocol version 1 [optional operations](http://www.daisy.org/projects/daisy-online-delivery/drafts/20100402/do-spec-20100402.html#apiReferenceOptional)
