@@ -19,8 +19,13 @@ Support for DAISY Online Delivery Protocol version 2.0.2 [optional operations](h
 * 5.2.6. The getQuestions Operation
 * 5.2.7. The getUserCredentials Operation
 * 5.2.8. The getKeyExchangeObject Operation
+
+We would also like to support speech synthesis (TTS) for the production of audiotitles from texttitles (which is necessary to support reading of titles on players without integrated TTS). The open source TTS alternative [eSpeak](http://espeak.sourceforge.net/) and other with open API:s.
+
+### Update 24th October 2016
+DODP v2 updated with optional operations: 
 * 5.2.9. The getTermsOfService Operation
 * 5.2.10. The acceptTermsOfService Operation
 * 5.2.11. The setProgressState Operation
+Release available at https://github.com/kolibre/Kolibre-KADOS/releases/tag/kolibre-kados-v0.2.1
 
-We would also like to support speech synthesis (TTS) for the production of audiotitles from texttitles (which is necessary to support reading of titles on players without integrated TTS). The open source TTS alternative [eSpeak](http://espeak.sourceforge.net/) and other with open API:s.
