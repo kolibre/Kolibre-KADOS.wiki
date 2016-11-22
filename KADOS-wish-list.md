@@ -1,4 +1,4 @@
-KADOS supports all required operations in the DAISY Online Delivery protocol, version 1 and 2.0.2. This is a wish list on features we'd like to implement (not in a prioritized order, but some features might depend on other features). Suggestions are of course very welcome, throw us a mail at info@kolibre.org or to our publicly available development mailing list dev@kolibre.org (archive available at https://groups.google.com/a/kolibre.org/forum/#!forum/dev)
+KADOS supports all required operations in the DAISY Online Delivery protocol, version 1 and 2.0.2, and some optional operations in version 2.0.2. Below we present wish lists on features we would like to implement (not in a prioritized order, but some features might depend on other features).
 
 Already implemented operations and features are available to check at our Github-page with KADOS releases https://github.com/kolibre/Kolibre-KADOS/releases/
 
@@ -26,3 +26,5 @@ Support for DAISY Online Delivery Protocol version 2.0.2 [optional operations](h
 * Speech synthesis (TTS) for the production of audiotitles from texttitles (which is necessary to support reading of titles on players without integrated TTS). The open source TTS alternative [eSpeak](http://espeak.sourceforge.net/) and other with open API:s.
 * Web browser admin interface for the administration of the service
 * Features for adding users and books via the web browser admin interface
+
+Suggestions are welcome, throw us a mail at info@kolibre.org or to our publicly available development mailing list dev@kolibre.org (archive available at https://groups.google.com/a/kolibre.org/forum/#!forum/dev)
