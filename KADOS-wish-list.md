@@ -28,3 +28,26 @@ Support for DAISY Online Delivery Protocol version 2.0.2 [optional operations](h
 * Features for adding users and books via a web browser admin interface
 
 Suggestions are welcome, throw us a mail at info@kolibre.org or to our publicly available development mailing list dev@kolibre.org (archive available at https://groups.google.com/a/kolibre.org/forum/#!forum/dev)
+
+### And for reference, features in DODP we already support
+
+DODP v1 
+* logOn (required)
+* logOff (required)
+* getServiceAttributes (required)
+* setReadingSystemAttributes (required)
+* getContentList (required)
+* getContentMetadata (required)
+* issueContent (required)
+* getContentResources (required)
+* returnContent (optional)
+
+DODP v2
+* logOn (required)
+* logOff (required)
+* getContentList (required)
+* getContentResources (required)
+* returnContent (required)
+* setProgressState (optional)
+* getTermsOfService (optional)
+* acceptTermsOfService (optional)
