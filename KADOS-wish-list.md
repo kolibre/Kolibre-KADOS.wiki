@@ -1,4 +1,4 @@
-KADOS supports all required operations in the DAISY Online Delivery protocol, version 1 and 2.0.2, and some optional operations in version 2.0.2. Below we present wish lists on features we would like to implement (not in a prioritized order, but some features might depend on other features).
+KADOS supports all required operations in the DAISY Online Delivery protocol, version 1 and 2.0.2, and some of the optional operations. Below we present wish lists on features we would like to implement (not in a prioritized order, but some features might depend on other features).
 
 Already implemented operations and features are available to check at our Github-page with KADOS releases https://github.com/kolibre/Kolibre-KADOS/releases/
 
