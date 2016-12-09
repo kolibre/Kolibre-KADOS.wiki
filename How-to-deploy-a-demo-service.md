@@ -1,4 +1,6 @@
-This document describes how to setup a DaisyOnline service with the DemoAdapter. There are several ways to setup a service depending on the platform and preferred web engine. In this document we have chosen a Linux distribution (Debian Wheezy) and three different web servers, PHP's inbuilt web server, Lighttpd and Apache2. This guide will not cover how to install Debian nor how to setup Lighttpd or Apache2 with support for PHP.
+This document describes how to setup a DAISY Online web service with the DemoAdapter. The adapter is a layer and API between the SOAP service and any type of data backend i.e. SQL databases or HTTPS REST request.
+
+There are several ways to setup a service depending on the platform and preferred web engine. In this document we have chosen a Linux distribution (Debian Wheezy) and three different web servers, PHP's inbuilt web server, Lighttpd and Apache2. This guide will not cover how to install Debian nor how to setup Lighttpd or Apache2 with support for PHP.
 
 ## Requirements
 
