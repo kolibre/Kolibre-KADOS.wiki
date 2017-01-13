@@ -79,7 +79,7 @@ set_include_path(get_include_path() . PATH_SEPARATOR . dirname(__FILE__) . '/../
 
 ## Configure PostgreSQL
 * Create a user say "kados" with password "kados"; Create a database say "kados" and schema "kados" with all rights to user "kados"
-* Run "demo.db.postgres.sql" script to create necessary tables and insert demo data
+* Run "[demo.db.postgres.sql](https://github.com/kolibre/Kolibre-KADOS/wiki/demo.db.postgres.sql)" script to create necessary tables and insert demo data
  
 ## Test run
 Open a command prompt, change directory to "tests" subsirectory inside kados deployed direcotry inside "d:\Apache\htdocs\kados" for example and execute 
