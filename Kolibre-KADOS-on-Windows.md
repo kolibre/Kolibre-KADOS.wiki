@@ -1,6 +1,6 @@
-# Kolibre KADOS on Windows with Apache + PHP and PostgreSql
-
 This guide was provided to Kolibre in December 2016 by Sandeep Dash at Tata Consultancy Services Limited, sandeep.dash@tcs.com
+
+# Kolibre KADOS on Windows with Apache + PHP and PostgreSql
 
 ## Background
 
