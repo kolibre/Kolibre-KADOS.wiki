@@ -35,7 +35,9 @@ index 11d2d59..2be0742 100644
 ```
 ## SQLite3 to MySQL
 
-TODO
+Have not yet found a working one liner that can transform the demo database to a MySQL equivalent. However,  possible with a some guidance from Stack Overflow and manually editing of the result.
+
+_TODO! Find a one liner to convert from SQLite3 to MySQL._
 
 Then apply the following change to the DemoAdapter.
 
