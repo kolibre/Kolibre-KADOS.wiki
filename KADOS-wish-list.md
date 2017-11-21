@@ -1,19 +1,15 @@
 KADOS supports all required operations in the DAISY Online Delivery protocol, version 1 and 2.0.2, and some of the optional operations. Below we present wish lists on features we would like to implement (not in a prioritized order, but some features might depend on other features).
 
-Already implemented operations and features are available to check at our Github-page with KADOS releases https://github.com/kolibre/Kolibre-KADOS/releases/
+Already implemented operations and features are available to check at our Github-page with [KADOS releases](https://github.com/kolibre/Kolibre-KADOS/releases/) and demo services are available at [kados.kolibre.org](http://kados.kolibre.org/).
 
 ### Wish list DODP v1
 Support for DAISY Online Delivery Protocol version 1 [optional operations](http://www.daisy.org/projects/daisy-online-delivery/drafts/20100402/do-spec-20100402.html#apiReferenceOptional)
-* Support for dynamic menus via getQuestions operation (development in progress autumn 2017)
-* Support for browsing user content (development in progress autumn 2017)
-* Support for acqusition service model (development in progress autumn 2017)
+
 * Support for protected digital talking books (PDTB) via getKeyExhangeObject operation
 
 ### Wish list DODP v2
 Support for DAISY Online Delivery Protocol version 2.0.2 [optional operations](http://www.daisy.org/projects/daisy-online-delivery/2-0/DODP2-0-2.html#optional-operations)
-* Support for addContentToBookshelf Operation (implemented but not released)
-* Support for getUserCredentials Operation (implemented but not released)
-* Support for getQuestions Operation (development in progress autumn 2017)
+
 * Support for getKeyExchangeObject Operation
 
 ### Wish list other features
@@ -39,6 +35,7 @@ DODP v1
 * markAnnouncementsAsRead (optional)
 * setBookmarks (optional)
 * getBookmarks (optional)
+* getQuestions (optional)
 
 DODP v2
 * logOn (required)
@@ -53,3 +50,6 @@ DODP v2
 * markAnnouncementsAsRead (optional)
 * updateBookmarks (optional)
 * getBookmarks (optional)
+* addContentToBookshelf (optional)
+* getUserCredentials (optional)
+* getQuestions (optional)
