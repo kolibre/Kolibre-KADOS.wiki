@@ -18,7 +18,7 @@ Support for DAISY Online Delivery Protocol version 2.0.2 [optional operations](h
 * Web browser admin interface for the administration of the service.
 * Features for adding users and books via a web browser admin interface (web-UI).
 
-Our publicly available development mailing list dev@kolibre.org is available to read at https://groups.google.com/a/kolibre.org/forum/#!forum/dev
+Our publicly available development mailing list dev@kolibre.org is available to read and join at https://groups.google.com/a/kolibre.org/forum/#!forum/dev
 
 ### And for reference, features in DODP we already support
 
