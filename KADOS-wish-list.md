@@ -13,6 +13,7 @@ Support for DAISY Online Delivery Protocol version 2.0.2 [optional operations](h
 * getKeyExchangeObject Operation
 
 ### Wish list other features
+* Implementation of REST service backend, for adding users and publications from other systems to KADOS database
 * Speech synthesis (TTS) for the production of audiotitles from texttitles (which is necessary to support reading of titles on players without an integrated TTS). The open source TTS alternative [eSpeak](http://espeak.sourceforge.net/) and other with open API:s.
 * Web browser admin interface for the administration of the service.
 * Features for adding users and books via a web browser admin interface (web-UI).
