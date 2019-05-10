@@ -10,4 +10,4 @@ Any relevant information missing? Send us an email at info@kolibre.org
 
 [KADOS Reading System Interoperability Evaluation (at kolibre.org)](http://www.kolibre.org/en/kados-interoperability)
 
-More information about the Kolibre association and its activities is to be found at the [Kolibre homepage] (http://www.kolibre.org/en/home).
+More information about the Kolibre association and its activities is to be found at the [Kolibre homepage](http://www.kolibre.org/en/home)
